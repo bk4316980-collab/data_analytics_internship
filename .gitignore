@@ -1,0 +1,20 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets / credentials
+.env
+*.pem
+kaggle.json
