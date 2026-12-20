@@ -1,0 +1,299 @@
+{
+  "audit": {
+    "raw_rows": 2240,
+    "raw_cols": 29,
+    "dropped_missing_income": 24,
+    "dropped_duplicate_profiles": 182,
+    "dropped_invalid_birth_year": 3,
+    "income_q1": 35482.0,
+    "income_q3": 68474.5,
+    "income_upper_fence": 117963.25,
+    "dropped_income_outliers": 8,
+    "dropped_constant_cols": [
+      "Z_CostContact",
+      "Z_Revenue"
+    ],
+    "cleaned_rows": 2023,
+    "cleaned_cols": 27
+  },
+  "model_features": [
+    "Customer_Age",
+    "Income",
+    "Total_Children",
+    "Total_Spending",
+    "Total_Purchases"
+  ],
+  "optimal_k": 6,
+  "cluster_metrics": [
+    {
+      "k": 2,
+      "Inertia": 5428.29,
+      "Silhouette_Score": 0.4018,
+      "Davies_Bouldin": 1.0128,
+      "Calinski_Harabasz": 1744.9
+    },
+    {
+      "k": 3,
+      "Inertia": 4421.79,
+      "Silhouette_Score": 0.3236,
+      "Davies_Bouldin": 1.1873,
+      "Calinski_Harabasz": 1300.41
+    },
+    {
+      "k": 4,
+      "Inertia": 3690.65,
+      "Silhouette_Score": 0.2918,
+      "Davies_Bouldin": 1.2674,
+      "Calinski_Harabasz": 1171.5
+    },
+    {
+      "k": 5,
+      "Inertia": 3179.81,
+      "Silhouette_Score": 0.2978,
+      "Davies_Bouldin": 1.1684,
+      "Calinski_Harabasz": 1100.32
+    },
+    {
+      "k": 6,
+      "Inertia": 2792.34,
+      "Silhouette_Score": 0.314,
+      "Davies_Bouldin": 1.1277,
+      "Calinski_Harabasz": 1057.88
+    },
+    {
+      "k": 7,
+      "Inertia": 2565.4,
+      "Silhouette_Score": 0.3087,
+      "Davies_Bouldin": 1.1852,
+      "Calinski_Harabasz": 988.81
+    },
+    {
+      "k": 8,
+      "Inertia": 2398.12,
+      "Silhouette_Score": 0.3022,
+      "Davies_Bouldin": 1.1591,
+      "Calinski_Harabasz": 926.29
+    },
+    {
+      "k": 9,
+      "Inertia": 2257.98,
+      "Silhouette_Score": 0.2905,
+      "Davies_Bouldin": 1.2117,
+      "Calinski_Harabasz": 876.01
+    },
+    {
+      "k": 10,
+      "Inertia": 2132.24,
+      "Silhouette_Score": 0.2895,
+      "Davies_Bouldin": 1.143,
+      "Calinski_Harabasz": 837.37
+    }
+  ],
+  "pca_explained_variance_ratio": [
+    0.5843,
+    0.2164
+  ],
+  "pca_total_variance_pct": 80.07,
+  "centroids_pca": [
+    [
+      0.9452244780073348,
+      0.3492517519669281
+    ],
+    [
+      -1.6383962169229602,
+      0.9824069053126113
+    ],
+    [
+      2.361360209152096,
+      0.5773199018248425
+    ],
+    [
+      -1.5889814801338324,
+      -0.9144103741103871
+    ],
+    [
+      2.214586374951227,
+      -1.2832551297767811
+    ],
+    [
+      -0.44487341844218775,
+      0.5761500877662824
+    ]
+  ],
+  "profiles": {
+    "0": {
+      "cluster_id": 0,
+      "name": "Frequent Deal-Seeking Families",
+      "tag": "Frequent Purchasers & Omnichannel Families",
+      "description": "Middle-aged family households (avg age 46.8, 1.17 children, avg income $63,057) making frequent purchases (19.0 orders, avg spend $890), leading all segments in web orders (6.6), deal purchases (3.6), and tenure (402 days).",
+      "recommendations": [
+        "Run loyalty point multipliers, multi-buy family bundle deals, and targeted email/web promo codes.",
+        "Cross-sell high-margin categories alongside staple meat and wine family baskets.",
+        "Use automated web retargeting and VIP family membership perks to retain long-tenured buyers."
+      ],
+      "stats": {
+        "Count": 425.0,
+        "Mean_Age": 46.76,
+        "Mean_Income": 63056.81,
+        "Mean_Children": 1.17,
+        "Mean_Spending": 890.1,
+        "Mean_Purchases": 19.0,
+        "Mean_Tenure": 402.05,
+        "Mean_Deals": 3.57,
+        "Mean_Web": 6.57,
+        "Mean_Catalog": 3.88,
+        "Mean_Store": 8.55,
+        "Mean_WebVisits": 5.3,
+        "Mean_Wines": 521.06,
+        "Mean_Meat": 180.86,
+        "Mean_Recency": 49.19,
+        "Share_Pct": 21.01
+      }
+    },
+    "1": {
+      "cluster_id": 1,
+      "name": "Budget-Conscious Large Families",
+      "tag": "Budget-Conscious & High-Dependent Households",
+      "description": "Value-focused households with the most dependents (avg 2.11 children, avg age 48.8) and moderate-low income ($41,040), keeping spending disciplined ($129) while actively seeking deals (3.1) and browsing online (6.4 visits/month).",
+      "recommendations": [
+        "Promote budget family value packs, bulk essentials, and clear percentage-off discount coupons.",
+        "Convert high monthly web browsing into orders via free-shipping thresholds and flash deal alerts.",
+        "Focus messaging on everyday affordability and household savings."
+      ],
+      "stats": {
+        "Count": 352.0,
+        "Mean_Age": 48.82,
+        "Mean_Income": 41040.17,
+        "Mean_Children": 2.11,
+        "Mean_Spending": 128.89,
+        "Mean_Purchases": 6.72,
+        "Mean_Tenure": 315.43,
+        "Mean_Deals": 3.07,
+        "Mean_Web": 2.52,
+        "Mean_Catalog": 0.72,
+        "Mean_Store": 3.48,
+        "Mean_WebVisits": 6.36,
+        "Mean_Wines": 70.75,
+        "Mean_Meat": 28.13,
+        "Mean_Recency": 49.88,
+        "Share_Pct": 17.4
+      }
+    },
+    "2": {
+      "cluster_id": 2,
+      "name": "Senior High-Income Loyalists",
+      "tag": "High-Income & Premium Catalog/Store Buyers",
+      "description": "Established high-income mature customers (avg age 58.7, avg income $75,568) with almost no children at home (0.14), strong spending ($1,375), and the highest purchase frequency (19.6) led by catalog and store channels.",
+      "recommendations": [
+        "Send personalized printed/digital catalogs featuring fine wines, gourmet meats, and gold gift sets.",
+        "Reward loyalty with white-glove store service, complimentary delivery, and multi-bottle case offers.",
+        "Highlight heritage, provenance, and effortless reorder subscriptions."
+      ],
+      "stats": {
+        "Count": 242.0,
+        "Mean_Age": 58.7,
+        "Mean_Income": 75568.31,
+        "Mean_Children": 0.14,
+        "Mean_Spending": 1374.81,
+        "Mean_Purchases": 19.6,
+        "Mean_Tenure": 353.77,
+        "Mean_Deals": 1.32,
+        "Mean_Web": 5.39,
+        "Mean_Catalog": 6.06,
+        "Mean_Store": 8.15,
+        "Mean_WebVisits": 3.01,
+        "Mean_Wines": 657.82,
+        "Mean_Meat": 435.47,
+        "Mean_Recency": 48.97,
+        "Share_Pct": 11.96
+      }
+    },
+    "3": {
+      "cluster_id": 3,
+      "name": "Young Low-Income Browsers",
+      "tag": "Low-Spending & High Web Engagement",
+      "description": "Younger entry-level shoppers (avg age 35.0) with the lowest average income ($29,786) and lowest spending ($104) across 6.0 purchases, despite generating the highest monthly website traffic (6.9 visits/month).",
+      "recommendations": [
+        "Introduce low-ticket starter packs, entry-price bundles, and first-order welcome discounts.",
+        "Use lightweight digital campaigns and referral credits to convert frequent website browsers.",
+        "Avoid pushing expensive luxury SKUs; focus on accessible impulse and trial items."
+      ],
+      "stats": {
+        "Count": 514.0,
+        "Mean_Age": 34.98,
+        "Mean_Income": 29785.66,
+        "Mean_Children": 0.89,
+        "Mean_Spending": 103.75,
+        "Mean_Purchases": 5.98,
+        "Mean_Tenure": 347.18,
+        "Mean_Deals": 2.0,
+        "Mean_Web": 2.29,
+        "Mean_Catalog": 0.53,
+        "Mean_Store": 3.16,
+        "Mean_WebVisits": 6.88,
+        "Mean_Wines": 35.71,
+        "Mean_Meat": 26.56,
+        "Mean_Recency": 47.94,
+        "Share_Pct": 25.41
+      }
+    },
+    "4": {
+      "cluster_id": 4,
+      "name": "Young Affluent High-Spenders",
+      "tag": "High-Income & Highest-Spending",
+      "description": "Young high-income customers (avg age 34.1, avg income $76,763) with minimal dependents (0.07 children), generating the highest average spending ($1,459) and 19.4 purchases without relying on discounts.",
+      "recommendations": [
+        "Offer exclusive VIP tiers, early access to premium wine/meat collections, and curated concierge bundles.",
+        "Prioritize premium brand storytelling and quality over discount coupons (low deal sensitivity).",
+        "Target via catalog and in-store experiential tastings to sustain high average order values."
+      ],
+      "stats": {
+        "Count": 240.0,
+        "Mean_Age": 34.13,
+        "Mean_Income": 76763.44,
+        "Mean_Children": 0.07,
+        "Mean_Spending": 1458.75,
+        "Mean_Purchases": 19.42,
+        "Mean_Tenure": 365.34,
+        "Mean_Deals": 1.04,
+        "Mean_Web": 5.16,
+        "Mean_Catalog": 5.64,
+        "Mean_Store": 8.62,
+        "Mean_WebVisits": 2.85,
+        "Mean_Wines": 660.22,
+        "Mean_Meat": 486.07,
+        "Mean_Recency": 49.1,
+        "Share_Pct": 11.86
+      }
+    },
+    "5": {
+      "cluster_id": 5,
+      "name": "Mature Moderate Spenders",
+      "tag": "Steady Moderate-Income Segment",
+      "description": "Mature moderate-income customers (avg age 55.3, avg income $45,107, 0.73 children) showing balanced, steady spending ($276) across 10.0 purchases in store and online.",
+      "recommendations": [
+        "Encourage basket expansion through personalized 'frequently bought together' recommendations.",
+        "Re-engage periodic buyers with seasonal wine/fruit specials and moderate loyalty incentives.",
+        "Nurture into higher-spending tiers via curated mid-price tasting packs."
+      ],
+      "stats": {
+        "Count": 250.0,
+        "Mean_Age": 55.26,
+        "Mean_Income": 45106.75,
+        "Mean_Children": 0.73,
+        "Mean_Spending": 275.62,
+        "Mean_Purchases": 10.01,
+        "Mean_Tenure": 326.68,
+        "Mean_Deals": 2.1,
+        "Mean_Web": 3.7,
+        "Mean_Catalog": 1.41,
+        "Mean_Store": 4.9,
+        "Mean_WebVisits": 5.46,
+        "Mean_Wines": 149.57,
+        "Mean_Meat": 52.89,
+        "Mean_Recency": 48.25,
+        "Share_Pct": 12.36
+      }
+    }
+  }
+}
